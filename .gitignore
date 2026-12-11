@@ -26,3 +26,6 @@ mobile/google-services.json
 mobile/GoogleService-Info.plist
 *.jks
 *.keystore
+chaitalk/backend/target/
+chaitalk/frontend/node_modules/
+chaitalk/frontend/dist/
